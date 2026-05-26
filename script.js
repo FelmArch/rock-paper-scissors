@@ -44,9 +44,15 @@ function playRound(humanChoice, computerChoice) {
 
     if (humanScore === 5) {
         resultadoDiv.textContent = "Parabéns! Chegaste aos 5 pontos e ganhaste o jogo!";
+        rockBtn.disabled = true;
+        paperBtn.disabled = true;
+        scissorsBtn.disabled = true;
     }
     else if (computerScore === 5) {
         resultadoDiv.textContent = "Fim de jogo! O computador atingiu 5 pontos e venceu!";
+        rockBtn.disabled = true;
+        paperBtn.disabled = true;
+        scissorsBtn.disabled = true;
     }
 }
 
@@ -70,4 +76,8 @@ reiniciarBtn.addEventListener("click", () => {
   computerScore = 0;  
   placarP.textContent = "jogador: 0 - Computador: 0";
   resultadoDiv.textContent = "Jogo reiniciado! Escolhe uma opção para começar.";
+  
+  rockBtn.disabled = false;
+  paperBtn.disabled = false;
+  scissorsBtn.disabled = false;
 })
