@@ -8,6 +8,8 @@ const paperBtn = document.querySelector("#paper");
 const scissorsBtn = document.querySelector("#scissors");
 const resultadoDiv = document.querySelector("#resultado");
 const placarP = document.querySelector("#placar");
+const reiniciarBtn = document.querySelector("#btnReiniciar");
+
 
 function getComputerChoice() {
     const number = Math.floor(Math.random() * 3)
@@ -63,4 +65,9 @@ scissorsBtn.addEventListener("click", () => {
     playRound("scissors", computerSelection);
 });
 
-
+reiniciarBtn.addEventListener("click", () => {
+  humanScore = 0;
+  computerScore = 0;  
+  placarP.textContent = "jogador: 0 - Computador: 0";
+  resultadoDiv.textContent = "Jogo reiniciado! Escolhe uma opção para começar.";
+})
