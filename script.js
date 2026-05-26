@@ -7,7 +7,7 @@ const rockBtn = document.querySelector("#rock");
 const paperBtn = document.querySelector("#paper");
 const scissorsBtn = document.querySelector("#scissors");
 const resultadoDiv = document.querySelector("#resultado");
-
+const placarP = document.querySelector("#placar");
 
 function getComputerChoice() {
     const number = Math.floor(Math.random() * 3)
@@ -36,6 +36,15 @@ function playRound(humanChoice, computerChoice) {
     } else {
         computerScore++;
         resultadoDiv.textContent = 'Perdeste! ' + computerChoice + ' vence ' + humanChoice;
+    }
+
+    placarP.textContent = "jogador:" + humanScore + " | computador: " + computerScore;
+
+    if (humanScore === 5) {
+        resultadoDiv.textContent = "Parabéns! Chegaste aos 5 pontos e ganhaste o jogo!";
+    }
+    else if (computerScore === 5) {
+        resultadoDiv.textContent = "Fim de jogo! O computador atingiu 5 pontos e venceu!";
     }
 }
 
