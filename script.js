@@ -2,7 +2,6 @@
 
 let humanScore = 0;
 let computerScore = 0;
-const playerName = prompt('Qual o seu Username?')
 
 
 function getComputerChoice() {
@@ -17,10 +16,6 @@ function getComputerChoice() {
     }
 }
 
-function getHumanChoice() {
-   const escolha = prompt('Escolhe: rock, paper ou scissors');
-   return escolha.toLowerCase();
-}
 
 function playRound(humanChoice, computerChoice) {
     if (humanChoice === computerChoice) {
@@ -40,36 +35,5 @@ function playRound(humanChoice, computerChoice) {
 }
 
 function playGame() {
-    let humanSelection = getHumanChoice();
-    let computerSelection = getComputerChoice();
-    playRound(humanSelection, computerSelection);
-
-    humanSelection = getHumanChoice();
-    computerSelection = getComputerChoice()
-    playRound(humanSelection, computerSelection)
     
-    humanSelection = getHumanChoice();
-    computerSelection = getComputerChoice()
-    playRound(humanSelection, computerSelection)
-    
-    humanSelection = getHumanChoice();
-    computerSelection = getComputerChoice()
-    playRound(humanSelection, computerSelection)
-
-    humanSelection = getHumanChoice();
-    computerSelection = getComputerChoice()
-    playRound(humanSelection, computerSelection)
-
-    console.log('Fim de Jogo.');
-    console.log('Pontuacao final ' + playerName + ': ' + humanScore + ' | computador: ' + computerScore);
-
-    if (humanScore > computerScore) {
-        console.log('🏆 Parabéns ' + playerName + '! Voce Venceuuu...!')
-    } else if (humanScore < computerScore) {
-        console.log('Opa... Voce Perdeu!, nao foi desta vez. Tenta novamente!');
-    } else {
-        console.log('🤝Grande jogo, mas tivemos um Empate técnico');
-    }
 }
-
-playGame();
