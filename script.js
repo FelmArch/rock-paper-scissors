@@ -6,6 +6,8 @@ let computerScore = 0;
 const rockBtn = document.querySelector("#rock");
 const paperBtn = document.querySelector("#paper");
 const scissorsBtn = document.querySelector("#scissors");
+const resultadoDiv = document.querySelector("#resultado");
+
 
 function getComputerChoice() {
     const number = Math.floor(Math.random() * 3)
@@ -22,7 +24,7 @@ function getComputerChoice() {
 
 function playRound(humanChoice, computerChoice) {
     if (humanChoice === computerChoice) {
-        console.log('Empate! Ambos escolheram ' + humanChoice);
+        resultadoDiv.textContent = 'Empate! Ambos escolheram ' + humanChoice;
     }
     else if (
         (humanChoice === 'rock' && computerChoice === 'scissors') ||
@@ -30,10 +32,10 @@ function playRound(humanChoice, computerChoice) {
         (humanChoice === 'scissors' && computerChoice === 'paper')
     ) {
         humanScore++;
-        console.log('Ganhaste! ' + humanChoice + ' vence ' + computerChoice);
+        resultadoDiv.textContent = 'Ganhaste! ' + humanChoice + ' vence ' + computerChoice;
     } else {
         computerScore++;
-        console.log('Perdeste! ' + computerChoice + ' vence ' + humanChoice);
+        resultadoDiv.textContent = 'Perdeste! ' + computerChoice + ' vence ' + humanChoice;
     }
 }
 
