@@ -80,4 +80,4 @@ reiniciarBtn.addEventListener("click", () => {
   rockBtn.disabled = false;
   paperBtn.disabled = false;
   scissorsBtn.disabled = false;
-})
+});
